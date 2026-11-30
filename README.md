@@ -1,4 +1,4 @@
-## Updated on 2026.11.29
+## Updated on 2026.11.30
 > Usage instructions: [here](./docs/README.md#usage)
 
 > This page is modified from [here](https://github.com/Vincentqyw/cv-arxiv-daily)
@@ -82,12 +82,15 @@
 |**2019-08-20**|**From Text to Sound: A Preliminary Study on Retrieving Sound Effects to Radio Stories**|Songwei Ge et.al.|[1908.07590](http://arxiv.org/abs/1908.07590)|null|
 |**2016-05-30**|**A Solver for a Theory of Strings and Bit-vectors**|Sanu Subramanian et.al.|[1605.09446](http://arxiv.org/abs/1605.09446)|null|
 
-<p align=right>(<a href=#updated-on-20261129>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261130>back to top</a>)</p>
 
 ## Dubbing Papers
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-11-27**|**Conformal Cache: Reliable Proxy-Discrepancy Caching for Fast Generative Inference**|Wenxiao Wu et.al.|[2611.37574](http://arxiv.org/abs/2611.37574)|null|
+|**2026-11-27**|**Aligning Physical Reasoning and Video Generation via Coupled Reinforcement Learning**|Yanzhe Hu et.al.|[2611.36916](http://arxiv.org/abs/2611.36916)|null|
+|**2026-11-25**|**Clifford Ergotropy -- determining the energetic cost of generating quantum magic**|Noah Kerzner et.al.|[2611.35309](http://arxiv.org/abs/2611.35309)|null|
 |**2026-11-24**|**The importance of shear strain in narrow Si/SiGe quantum wells**|Hudaiba Soomro et.al.|[2611.16015](http://arxiv.org/abs/2611.16015)|null|
 |**2026-11-24**|**Conformality lost in Anderson localization in infinite dimensions, and regained in finite dimensions: a phenomenological theory of the Anderson transition in high dimensions**|Antonello Scardicchio et.al.|[2611.32725](http://arxiv.org/abs/2611.32725)|null|
 |**2026-11-24**|**A Framework for Graph Node Symmetric Quantification under Dataset Shift**|Alessio Micheli et.al.|[2611.32403](http://arxiv.org/abs/2611.32403)|null|
@@ -5402,5 +5405,5 @@
 |**2013-10-01**|**Stealth Stops and Spin Correlation: A Snowmass White Paper**|Zhenyu Han et.al.|[1310.0356](http://arxiv.org/abs/1310.0356)|null|
 |**2013-09-26**|**PyR@TE: Renormalization Group Equations for General Gauge Theories**|Florian Lyonnet et.al.|[1309.7030](http://arxiv.org/abs/1309.7030)|null|
 
-<p align=right>(<a href=#updated-on-20261129>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261130>back to top</a>)</p>
 
