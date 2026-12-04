@@ -1,4 +1,4 @@
-## Updated on 2026.12.03
+## Updated on 2026.12.04
 > Usage instructions: [here](./docs/README.md#usage)
 
 > This page is modified from [here](https://github.com/Vincentqyw/cv-arxiv-daily)
@@ -82,13 +82,16 @@
 |**2019-08-20**|**From Text to Sound: A Preliminary Study on Retrieving Sound Effects to Radio Stories**|Songwei Ge et.al.|[1908.07590](http://arxiv.org/abs/1908.07590)|null|
 |**2016-05-30**|**A Solver for a Theory of Strings and Bit-vectors**|Sanu Subramanian et.al.|[1605.09446](http://arxiv.org/abs/1605.09446)|null|
 
-<p align=right>(<a href=#updated-on-20261203>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261204>back to top</a>)</p>
 
 ## Dubbing Papers
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-03**|**Euclid: The Linear Point standard ruler on the Euclid Flagship simulation**|F. Oppizzi et.al.|[2612.05703](http://arxiv.org/abs/2612.05703)|null|
+|**2026-12-03**|**Deep Newton Unfolding Guided Low-Rank Representation for Subspace Clustering**|Hui Chen et.al.|[2612.05296](http://arxiv.org/abs/2612.05296)|null|
 |**2026-12-02**|**LongSTVG: A Large-Scale Benchmark for Long-Form Spatio-Temporal Video Grounding**|Bing Fan et.al.|[2612.03197](http://arxiv.org/abs/2612.03197)|null|
+|**2026-12-02**|**Primordial Black Holes and Fading Dark Sector in the DESI Era**|Luis A. Anchordoqui et.al.|[2612.04496](http://arxiv.org/abs/2612.04496)|null|
 |**2026-11-29**|**Conformality lost in Anderson localization in infinite dimensions, and regained in finite dimensions: a phenomenological theory of the Anderson transition in high dimensions**|Antonello Scardicchio et.al.|[2611.32725](http://arxiv.org/abs/2611.32725)|null|
 |**2026-11-28**|**Average-Case Lower Bounds For Sparse-Attention LLMs (Or: Why Open-Source LLMs Are Falling Behind?)**|Youlong Ding et.al.|[2611.39147](http://arxiv.org/abs/2611.39147)|null|
 |**2026-11-27**|**Conformal Cache: Reliable Proxy-Discrepancy Caching for Fast Generative Inference**|Wenxiao Wu et.al.|[2611.37574](http://arxiv.org/abs/2611.37574)|null|
@@ -5407,5 +5410,5 @@
 |**2013-10-01**|**Stealth Stops and Spin Correlation: A Snowmass White Paper**|Zhenyu Han et.al.|[1310.0356](http://arxiv.org/abs/1310.0356)|null|
 |**2013-09-26**|**PyR@TE: Renormalization Group Equations for General Gauge Theories**|Florian Lyonnet et.al.|[1309.7030](http://arxiv.org/abs/1309.7030)|null|
 
-<p align=right>(<a href=#updated-on-20261203>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261204>back to top</a>)</p>
 
