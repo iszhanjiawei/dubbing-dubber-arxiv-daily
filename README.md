@@ -91,6 +91,7 @@
 |---|---|---|---|---|
 |**2026-12-18**|**Learning World Dynamics from Deblurring Discrepancy for Hand Trajectory Prediction**|Junyi Ma et.al.|[2612.30000](http://arxiv.org/abs/2612.30000)|null|
 |**2026-12-18**|**PromptDub: Multimodal Director Prompts for Expressive Dubbing Resynthesis**|Waris Quamer et.al.|[2612.29967](http://arxiv.org/abs/2612.29967)|null|
+|**2026-12-18**|**Spectral chaos in discrete classical systems**|Pavel Orlov et.al.|[2612.31305](http://arxiv.org/abs/2612.31305)|null|
 |**2026-12-16**|**Tcell: Mitigating Harmful Fine-tuning for Large Language Models via Gradient Alignment**|Tiansheng Huang et.al.|[2612.25747](http://arxiv.org/abs/2612.25747)|null|
 |**2026-12-15**|**The Pandora Axion Model: Reducing the Axion Mass with Nelson-Barr**|Alexey Kivel et.al.|[2612.24971](http://arxiv.org/abs/2612.24971)|null|
 |**2026-12-15**|**Plann3r: Predicting Planning Costs Grounded in 3D**|Aditya Vadali et.al.|[2612.24826](http://arxiv.org/abs/2612.24826)|null|
