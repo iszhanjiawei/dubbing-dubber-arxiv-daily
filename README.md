@@ -89,9 +89,15 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-21**|**Singular Localization in One-Dimensional Quasiperiodic Lattices**|Wenzhi Wang et.al.|[2612.34073](http://arxiv.org/abs/2612.34073)|null|
+|**2026-12-21**|**Converting Neural Architectures to Clustering Algorithms**|Alan Oursland et.al.|[2612.33843](http://arxiv.org/abs/2612.33843)|null|
+|**2026-12-20**|**Modular quantization, Floquet CFT and gravity in (A)dS**|Suchetan Das et.al.|[2612.16545](http://arxiv.org/abs/2612.16545)|null|
+|**2026-12-20**|**Thermally stable fracton orders in bootstrapped homological product codes**|Meng-Yuan Li et.al.|[2612.33713](http://arxiv.org/abs/2612.33713)|null|
+|**2026-12-20**|**Gaia's Eleven: A 1.31-Day Black Hole Binary and Ten Further Dormant Black Holes discovered through Joint Astrometric and Spectroscopic Modeling of Gaia DR4**|Wassim Tenachi et.al.|[2612.33435](http://arxiv.org/abs/2612.33435)|null|
 |**2026-12-18**|**Learning World Dynamics from Deblurring Discrepancy for Hand Trajectory Prediction**|Junyi Ma et.al.|[2612.30000](http://arxiv.org/abs/2612.30000)|null|
 |**2026-12-18**|**PromptDub: Multimodal Director Prompts for Expressive Dubbing Resynthesis**|Waris Quamer et.al.|[2612.29967](http://arxiv.org/abs/2612.29967)|null|
 |**2026-12-18**|**Spectral chaos in discrete classical systems**|Pavel Orlov et.al.|[2612.31305](http://arxiv.org/abs/2612.31305)|null|
+|**2026-12-18**|**Understanding AI Psychosis as a Culture-Bound Syndrome: Intervention Approaches for AI-Grounded Interactional Distress**|Sachin R. Pendse et.al.|[2612.31715](http://arxiv.org/abs/2612.31715)|null|
 |**2026-12-16**|**Tcell: Mitigating Harmful Fine-tuning for Large Language Models via Gradient Alignment**|Tiansheng Huang et.al.|[2612.25747](http://arxiv.org/abs/2612.25747)|null|
 |**2026-12-15**|**The Pandora Axion Model: Reducing the Axion Mass with Nelson-Barr**|Alexey Kivel et.al.|[2612.24971](http://arxiv.org/abs/2612.24971)|null|
 |**2026-12-15**|**Plann3r: Predicting Planning Costs Grounded in 3D**|Aditya Vadali et.al.|[2612.24826](http://arxiv.org/abs/2612.24826)|null|
@@ -103,7 +109,6 @@
 |**2026-12-11**|**5d SCFTs from Untwisted Orbifolds of the Conifold**|Darius Dramburg et.al.|[2612.19243](http://arxiv.org/abs/2612.19243)|null|
 |**2026-12-11**|**GReDI: Relational Database Imputation via Conditional Heterogeneous Graph Diffusion**|Yaqi Yang et.al.|[2612.18850](http://arxiv.org/abs/2612.18850)|null|
 |**2026-12-10**|**A minimal axion-like model for a light pseudoscalar: from the LHC to Yukawa radiation at LEP and FCC-ee**|Giorgio Arcadi et.al.|[2612.16884](http://arxiv.org/abs/2612.16884)|null|
-|**2026-12-10**|**Modular quantization, Floquet CFT and gravity in (A)dS**|Suchetan Das et.al.|[2612.16545](http://arxiv.org/abs/2612.16545)|null|
 |**2026-12-10**|**Zeros of Higher-Derivative Pion Amplitudes: Hidden in Plane Site**|Călin Mihai Ghizdaveţ et.al.|[2612.16426](http://arxiv.org/abs/2612.16426)|null|
 |**2026-12-04**|**DAR-Dub: A Multi-Agent Director-Actor-Reviewer Framework for Scenario-level Emotionally Consistent Movie Dubbing**|Qinglei Wang et.al.|[2612.06997](http://arxiv.org/abs/2612.06997)|null|
 |**2026-12-04**|**Axion-meson mixing and axion-photon coupling at NNLO in large- $N_C$ chiral perturbation theory**|Xin-Qiang Li et.al.|[2612.06831](http://arxiv.org/abs/2612.06831)|null|
