@@ -89,6 +89,7 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-30**|**On the nature of the high temperature phase of QCD**|Saumen Datta et.al.|[2612.48997](http://arxiv.org/abs/2612.48997)|null|
 |**2026-12-29**|**OR-Talk: Occlusion-Robust Lip Synchronization via Selective Appearance Transport**|Zhiming Gao et.al.|[2612.46199](http://arxiv.org/abs/2612.46199)|null|
 |**2026-12-29**|**Dual-Purpose Pilots for Blind Space-Time Nulling of Wideband Jammers in MIMO-OFDM**|M. A. Teeti et.al.|[2612.46124](http://arxiv.org/abs/2612.46124)|null|
 |**2026-12-28**|**LFPV2: Adaptive Light Field Primitive for Generalized Novel View Synthesis**|Liang Chen et.al.|[2612.44141](http://arxiv.org/abs/2612.44141)|null|
